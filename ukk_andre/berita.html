@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berita SMKN 4</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+
+      <!-- Navbar -->
+   <header class="bg-gray-900 sticky top-0 z-50">
+      <nav class="text-white w-11/12 md:container mx-auto py-4 flex justify-between items-center">
+        <!-- Logo -->
+        <a href="index.html" class="text-xl md:text-2xl font-bold flex items-center gap-2">
+          <img src="Logo_SMK_Negeri_4_Tasikmalaya (2).png" class="w-10"> SMKN 4 TASIKMALAYA
+        </a>
+
+        <!-- Menu (Desktop) -->
+        <ul class="hidden md:flex space-x-6">
+          <li><a href="/index.html" class="hover:text-gray-400">Beranda</a></li>
+          <li><a href="/profil.html" class="hover:text-gray-400">Profil</a></li>
+          <li><a href="/ekstrakurikuler.html" class="hover:text-gray-400">Ekstrakurikuler</a></li>
+          <li><a href="/berita.html" class="hover:text-gray-400">Berita</a></li>
+          <li><a href="/galeri.html" class="hover:text-gray-400">Galeri</a></li>
+          <li><a href="/kontakkami.html" class="hover:text-gray-400">Kontak Kami</a></li>
+        </ul>
+
+        <!-- Hamburger (Mobile) -->
+        <div class="md:hidden">
+          <button id="menu-btn" class="focus:outline-none">
+            <i class="fa-solid fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Dropdown Mobile -->
+      <div id="mobile-menu" class="hidden bg-gray-800 text-white md:hidden">
+        <ul class="flex flex-col space-y-4 p-4">
+          <li><a href="/index.html" class="hover:text-gray-400">Beranda</a></li>
+          <li><a href="/profil.html" class="hover:text-gray-400">Profil</a></li>
+          <li><a href="/ekstrakurikuler.html" class="hover:text-gray-400">Ekstrakurikuler</a></li>
+          <li><a href="/berita.html" class="hover:text-gray-400">Berita</a></li>
+          <li><a href="/galeri.html" class="hover:text-gray-400">Galeri</a></li>
+          <li><a href="/kontakkami.html" class="hover:text-gray-400">Kontak Kami</a></li>
+        </ul>
+      </div>
+    </header>
+
+  <!-- Container Utama -->
+  <div class="flex justify-center mt-10">
+    <div class="w-11/12 md:w-3/4">
+
+      <!-- Berita Terbaru -->
+      <h2 class="text-center text-2xl font-bold mb-6">Berita Terbaru</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Card Berita -->
+        <div class="bg-white shadow-md rounded-xl overflow-hidden">
+          <img src="jalansehat.JPG" class="w-full h-56 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-lg">Jalan Sehat Dalam Rangka HUT RI Ke 80</h3>
+            <p class="text-gray-600 text-sm mt-2">
+              SMK Negeri 4 Tasikmalaya mengadakan jalan sehat...
+            </p>
+            <a href="#" class="text-blue-600 text-sm mt-3 inline-block">Baca Selengkapnya</a>
+          </div>
+        </div>
+
+        <div class="bg-white shadow-md rounded-xl overflow-hidden">
+          <img src="Aksiekologi.jpg" class="w-full h-56 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-lg">Aksi Ekologi Pada Kegiatan MPLS 2025</h3>
+            <p class="text-gray-600 text-sm mt-2">
+              Kegiatan MPLS dilaksanakan dengan mengusung tema...
+            </p>
+            <a href="#" class="text-blue-600 text-sm mt-3 inline-block">Baca Selengkapnya</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Berita Lainnya -->
+      <h2 class="text-center text-2xl font-bold my-8">Berita Lainnya</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Card berita lainnya -->
+        <div class="bg-white shadow-md rounded-xl overflow-hidden">
+          <img src="talkshowamerika.JPG" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-md">Talkshow Dengan Siswa Magang Dari Amerika</h3>
+            <a href="#" class="text-blue-600 text-sm mt-2 inline-block">Baca Selengkapnya</a>
+          </div>
+        </div>
+
+        <div class="bg-white shadow-md rounded-xl overflow-hidden">
+          <img src="pelepasansiswa.JPG" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-md">Pelepasan Siswa/i Kelas XII</h3>
+            <a href="#" class="text-blue-600 text-sm mt-2 inline-block">Baca Selengkapnya</a>
+          </div>
+        </div>
+
+        <div class="bg-white shadow-md rounded-xl overflow-hidden">
+          <img src="Marcopolo.jpg" class="w-full h-40 object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-md">Touring Macopolo</h3>
+            <a href="#" class="text-blue-600 text-sm mt-2 inline-block scroll-smooth">Baca Selengkapnya</a>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  <!-- Footer -->
+<section id="galeri" class="w-11/12 md:container mx-auto py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.2131637995935!2d108.24960308482454!3d-7.329939953194901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f59eeb6bda36f%3A0xa9e724a275da6c2d!2sSMK%20Negeri%204%20Tasikmalaya!5e0!3m2!1sid!2sid!4v1755759470096!5m2!1sid!2sid" class="w-full h-full" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> 
+        <div>
+          
+          <h3 class="text-5xl font-bold mb-5">Hubungi Kami</h3>
+          <p class="mb-5">Jl. Depok, Sukamenak, Kec. Purbaratu, Kab. Tasikmalaya, Jawa Barat 46196 </p>
+          <p class="mb-5 pb-5 border-b border-gray-900">+(62)265312059</p>
+          <p class="mb-5 pb-5 border-b border-gray-900">info@smkn4tsm.sch.id</p>
+          <ul class="md:flex md:space-x-5">
+            <li>
+              <a href="https://www.tiktok.com/@smkn4tasikmalaya?_t=ZS-8z3YUwg8VGP&_r=1"><i class="fa-brands fa-tiktok"></i> Tiktok</a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/smkn4tsmofficial?igsh=MW94NmtlenB3NHcyNA=="><i class="fa-brands fa-instagram"></i> Instagram</a>
+            </li>
+            <li>
+              <a href=""><i class="fa-brands fa-twitter"></i> Twitter</a>
+            </li>
+            <li>
+              <a href="https://youtube.com/@smkn4tasikmalayamediaoffic704?si=CXvBo0l5iSKx5Oj6"><i class="fa-brands fa-youtube"></i> YouTube</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  <footer class="bg-gray-900 text-white py-5 text-center font-semibold">
+    &copy; 2025 Dibuat Dengan ❤️ Oleh Andre Rizki Kurnia
+  </footer>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>WEB SMKN 4 TASIKMALAYA</title>
+  
+  </head>
+  <body class="w-full min-h-screen">
+    <!-- header-->
+    <header class="bg-gray-900 sticky top-0 z-50">
+      <nav class="text-white w-11/12 md:container mx-auto py-4 flex justify-between items-center">
+        <!-- Logo -->
+        <a href="index.html" class="text-xl md:text-2xl font-bold flex items-center gap-2">
+          <img src="Logo_SMK_Negeri_4_Tasikmalaya (2).png" class="w-10"> SMKN 4 TASIKMALAYA
+        </a>
+
+        <!-- Menu (Desktop) -->
+        <ul class="hidden md:flex space-x-6">
+          <li><a href="/index.html" class="hover:text-gray-400">Beranda</a></li>
+          <li><a href="/profil.html" class="hover:text-gray-400">Profil</a></li>
+          <li><a href="/ekstrakurikuler.html" class="hover:text-gray-400">Ekstrakurikuler</a></li>
+          <li><a href="/berita.html" class="hover:text-gray-400">Berita</a></li>
+          <li><a href="/galeri.html" class="hover:text-gray-400">Galeri</a></li>
+          <li><a href="/kontakkami.html" class="hover:text-gray-400">Kontak Kami</a></li>
+        </ul>
+
+        <!-- Hamburger (Mobile) -->
+        <div class="md:hidden">
+          <button id="menu-btn" class="focus:outline-none">
+            <i class="fa-solid fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Dropdown Mobile -->
+      <div id="mobile-menu" class="hidden bg-gray-800 text-white md:hidden">
+        <ul class="flex flex-col space-y-4 p-4">
+          <li><a href="/index.html" class="hover:text-gray-400">Beranda</a></li>
+          <li><a href="/profil.html" class="hover:text-gray-400">Profil</a></li>
+          <li><a href="/ekstrakurikuler.html" class="hover:text-gray-400">Ekstrakurikuler</a></li>
+          <li><a href="/berita.html" class="hover:text-gray-400">Berita</a></li>
+          <li><a href="/galeri.html" class="hover:text-gray-400">Galeri</a></li>
+          <li><a href="/kontakkami.html" class="hover:text-gray-400">Kontak Kami</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- hero -->
+    <section class="bg-[url('logosmk.jpg')] top-0 bg-cover ">
+      <div class="container mx-auto text-center text-white h-screen flex items-center">
+        <div class="mx-auto w-3/4 md:w-2/4">
+          <h3 class="text-5xl font-bold text-center mb-5">SMKN 4 TASIKMALAYA</h3>
+          <h3 class="text-3xl font-bold text-center mb-5">"BISA HEBAT"</h3>
+          <p class="text-wht-500 mb-5">CAKAP BERIMTAK (cerdas,aktif,kompetitif,adaptif dan produktif berlandaskan iman dan takwa)</p>
+          <a href="#profile" class="bg-blue-500 text-white py-2 px-5 rounded-xl hover:bg-blue-800">See All </a>
+        </div>
+      </div>
+    </section>
+
+    <!--data smk-->
+    <section id="#" class="py-20 bg-white">
+      <h3 class="text-5xl font-bold text-center mb-5">Data SMKN 4 TSM</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 w-11/12 md:container mx-auto gap-6">
+        <!-- portofolio 1-->
+       <div class="shadow-xl flex flex-col items-center justify-center text-center">
+  <a href="">
+    <h4 class="font-bold text-5xl">1560</h4>
+    <div class="py-3 px-5">
+      <h4 class="font-bold">Peserta Didik</h4>
+    </div>
+  </a>
+</div>
+
+        <!-- portofolio 2-->
+        <div class="shadow-xl flex flex-col items-center justify-center text-center">
+  <a href="">
+    <h4 class="font-bold text-5xl">100</h4>
+    <div class="py-3 px-5">
+      <h4 class="font-bold">Guru</h4>
+    </div>
+  </a>
+</div>
+        <!-- portofolio 2-->
+        <div class="shadow-xl flex flex-col items-center justify-center text-center">
+  <a href="">
+    <h4 class="font-bold text-5xl">45</h4>
+    <div class="py-3 px-5">
+      <h4 class="font-bold">Rombel</h4>
+    </div>
+  </a>
+</div>
+         <!-- portofolio 8-->
+       <div class="shadow-xl flex flex-col items-center justify-center text-center">
+  <a href="">
+    <h4 class="font-bold text-5xl">5</h4>
+    <div class="py-3 px-5">
+      <h4 class="font-bold">Konsentrasi Keahlian</h4>
+    </div>
+  </a>
+</div>
+      </div>
+    </section>
+        
+     <!-- sambutan kepala sekolah -->
+    <section class="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-3 gap-10 items-center">
+      <!-- Foto Kepala Sekolah -->
+      <div class="flex flex-col justify-center">
+        <img src="kepsek2.png" alt="Kepala Sekolah" class="">
+         </p>
+        <div class="justify-center mt-8 items-center">
+          <h1 class="font-bold text-3xl">Kurniawan, S.Pd., M.Pd</h1>
+          <p class="font-semibold">Kepala Sekolah</p>
+        </div>
+      </div>
+      <!-- Sambutan -->
+      <div class="md:col-span-2">
+        <h2 class="text-center text-3xl md:text-4xl font-bold mb-6">
+          Selamat Datang Di <br>
+          <span class="text-white bg-cyan-800 px-2 rounded">Sekolah Pusat Keunggulan</span>
+        </h2>
+        <h3 class="text-xl font-bold mb-4">Assalamualaikum Wr Wb</h3>
+        <p class="text-dark-700 leading-relaxed mb-4">
+          Selamat datang di SMKN 4 Tasikmalaya. Segala puji dan syukur kita panjatkan kehadirat Allah SWT, semoga kita semua ada dalam lindungan-Nya. 
+          Dan atas perkenan-Nya pula kami dapat menghadirkan website SMK Negeri 4 Tasikmalaya ini. Kami berharap dengan adanya website ini para pengunjung dapat 
+          mengenal lebih jauh tentang sekolah kami sehingga dapat mempererat tali silaturrahmi antara sekolah dengan masyarakat demi kemajuan kita bersama.
+        </p>
+        <p class="text-dark-700 leading-relaxed mb-4">
+          Tiada gading yang tak retak, website kami ini masih dalam proses pengembangan, masih banyak kekurangan yang harus kami perbaiki. 
+          Kritik dan sarannya yang membangun sangat kami harapkan untuk pengembangan ke depan. Akhirnya, saya mengucapkan terimakasih 
+          yang sebesar-besarnya kepada semua pihak atas segala bantuan dan fasilitas yang telah diberikan. Semoga semua yang kita lakukan 
+          bermanfaat bagi masyarakat. </p>
+       <span class="font-semibold">Waalaikumsalam wr wb</span>
+      </div>
+    </section>
+    <!-- tutup sambutan -->
+
+    <!-- services -->
+    <section id="profile" class="bg-gray-200 py-20">
+      <div class="w-11/12 md:container mx-auto">
+        <h3 class="text-5xl font-bold text-center mb-5">Profil V4TAS</h3>
+        <div class="flex flex-wrap items-center justify-center gap-8">
+
+          <!-- service 2-->
+          <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl items-start">
+            <img width="100px" class="items-center" src="https://purbaqueen.github.io/pis/assets/img/logo/pplg.png" />
+            <div>
+              <h4 class="text-2xl font-bold mb-5">PPLG</h4>
+              <p class="text-gray-500 mb-5"> Konsentrasi keahlian ini mempelajari cara merancang, mengembangkan, dan memelihara perangkat lunak, termasuk aplikasi berbasis desktop, web, dan mobile. Siswa juga diajarkan teknik pembuatan gim, seperti desain level, animasi, dan pemrograman gim, menggunakan teknologi dan perangkat lunak terkini.</p>
+            </div>
+          </div>
+
+          <!-- service 3-->
+          <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl items-start">
+            <img width="100px" class="items-center" src="https://purbaqueen.github.io/pis/assets/img/logo/tkjt.png " />
+            <div>
+              <h4 class="text-2xl font-bold mb-5">TJKT</h4>
+              <p class="text-gray-500 mb-5">Konsentrasi keahlian ini fokus pada penguasaan konsep dan praktik dalam membangun, mengelola, dan mengamankan jaringan komputer. Siswa akan mempelajari teknologi jaringan, administrasi server, troubleshooting, serta konfigurasi perangkat jaringan seperti router dan switch.</p>
+            </div>
+          </div>
+          <!-- service 34-->
+           <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl items-start">
+            <img width="100px" class="items-center" src="https://purbaqueen.github.io/pis/assets/img/logo/tbsm.png" />
+            <div>
+              <h4 class="text-2xl font-bold mb-5">TBSM</h4>
+              <p class="text-gray-500 mb-5">Konsentrasi keahlian ini mempelajari teknik perawatan, perbaikan, dan modifikasi sepeda motor, sekaligus menanamkan keterampilan kewirausahaan. Siswa diajarkan cara membuka dan mengelola bisnis bengkel, termasuk aspek pemasaran dan manajemen.</p>
+            </div>
+          </div>
+           <!-- service 5-->
+          <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl items-start">
+            <img width="100px" class="items-center" src="dkv.jpg" />
+            <div>
+              <h4 class="text-2xl font-bold mb-5">DKV</h4>
+              <p class="text-gray-500 mb-5">Konsentrasi keahlian ini mengajarkan seni dan teknik dalam menciptakan desain visual yang komunikatif dan menarik. Materi meliputi desain grafis, fotografi, ilustrasi, dan media digital untuk kebutuhan branding, promosi, atau media publikasi.</p>
+            </div>
+          </div>
+          <!-- service 6-->
+          <div class="flex space-x-5 py-8 px-8 bg-white rounded-xl items-center">
+            <img width="100px" class="items-center" src="https://purbaqueen.github.io/pis/assets/img/logo/toi.png" />
+            <div>
+              <h4 class="text-2xl font-bold mb-5">TOI</h4>
+              <p class="text-gray-500 mb-5">Konsentrasi keahlian ini berfokus pada teknologi otomotif yang diterapkan dalam skala industri. Siswa akan belajar tentang sistem mekanik kendaraan modern, produksi komponen otomotif, dan pengelolaan peralatan industri yang berkaitan dengan otomotif.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- galeri -->
+    <section id="galeri" class="w-11/12 md:container mx-auto py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.2131637995935!2d108.24960308482454!3d-7.329939953194901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f59eeb6bda36f%3A0xa9e724a275da6c2d!2sSMK%20Negeri%204%20Tasikmalaya!5e0!3m2!1sid!2sid!4v1755759470096!5m2!1sid!2sid" class="w-full h-full" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> 
+        <div>
+          
+          <h3 class="text-5xl font-bold mb-5">Hubungi Kami</h3>
+          <p class="mb-5">Jl. Depok, Sukamenak, Kec. Purbaratu, Kab. Tasikmalaya, Jawa Barat 46196 </p>
+          <p class="mb-5 pb-5 border-b border-gray-900">+(62)265312059</p>
+          <p class="mb-5 pb-5 border-b border-gray-900">info@smkn4tsm.sch.id</p>
+          <ul class="md:flex md:space-x-5">
+            <li>
+              <a href="https://www.tiktok.com/@smkn4tasikmalaya?_t=ZS-8z3YUwg8VGP&_r=1"><i class="fa-brands fa-tiktok"></i> Tiktok</a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/smkn4tsmofficial?igsh=MW94NmtlenB3NHcyNA=="><i class="fa-brands fa-instagram"></i> Instagram</a>
+            </li>
+            <li>
+              <a href=""><i class="fa-brands fa-twitter"></i> Twitter</a>
+            </li>
+            <li>
+              <a href="https://youtube.com/@smkn4tasikmalayamediaoffic704?si=CXvBo0l5iSKx5Oj6"><i class="fa-brands fa-youtube"></i> YouTube</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- tutup galeri -->
+
+    <footer class="bg-gray-900 text-white py-5 text-center font-semibold">&copy; 2025 Dibuat Dengan ❤️ Oleh Andre Rizki Kurnia
+    </footer>
+
+    <script>
+      const menuBtn = document.getElementById('menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    </script>
+  </body>
+</html>

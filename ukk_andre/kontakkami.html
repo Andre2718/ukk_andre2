@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak Kami - SMKN 4 Tasikmalaya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  </head>
+  <body class="bg-gray-100">
+    <!-- Navbar -->
+    <header class="bg-gray-900 sticky top-0 z-50">
+      <nav
+        class="text-white w-11/12 md:container mx-auto py-4 flex justify-between items-center"
+      >
+        <!-- Logo -->
+        <a
+          href="index.html"
+          class="text-xl md:text-2xl font-bold flex items-center gap-2"
+        >
+          <img src="Logo_SMK_Negeri_4_Tasikmalaya (2).png" class="w-10" /> SMKN
+          4 TASIKMALAYA
+        </a>
+
+        <!-- Menu (Desktop) -->
+        <ul class="hidden md:flex space-x-6">
+          <li><a href="/index.html" class="hover:text-gray-400">Beranda</a></li>
+          <li><a href="/profil.html" class="hover:text-gray-400">Profil</a></li>
+          <li>
+            <a href="/ekstrakurikuler.html" class="hover:text-gray-400"
+              >Ekstrakurikuler</a
+            >
+          </li>
+          <li><a href="/berita.html" class="hover:text-gray-400">Berita</a></li>
+          <li><a href="/galeri.html" class="hover:text-gray-400">Galeri</a></li>
+          <li>
+            <a href="/kontakkami.html" class="hover:text-gray-400"
+              >Kontak Kami</a
+            >
+          </li>
+        </ul>
+
+        <!-- Hamburger (Mobile) -->
+        <div class="md:hidden">
+          <button id="menu-btn" class="focus:outline-none">
+            <i class="fa-solid fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Dropdown Mobile -->
+      <div id="mobile-menu" class="hidden bg-gray-800 text-white md:hidden">
+        <ul class="flex flex-col space-y-4 p-4">
+          <li><a href="/index.html" class="hover:text-gray-400">Beranda</a></li>
+          <li><a href="/profil.html" class="hover:text-gray-400">Profil</a></li>
+          <li>
+            <a href="/ekstrakurikuler.html" class="hover:text-gray-400"
+              >Ekstrakurikuler</a
+            >
+          </li>
+          <li><a href="/berita.html" class="hover:text-gray-400">Berita</a></li>
+          <li><a href="/galeri.html" class="hover:text-gray-400">Galeri</a></li>
+          <li>
+            <a href="/kontakkami.html" class="hover:text-gray-400"
+              >Kontak Kami</a
+            >
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="bg-blue-600 py-20 text-center text-white">
+      <h1 class="text-5xl font-bold mb-3">Kontak Kami</h1>
+      <p class="text-lg">
+        Hubungi SMKN 4 Tasikmalaya untuk informasi lebih lanjut
+      </p>
+    </section>
+
+    <!-- Kontak & Form -->
+    <section
+      class="container mx-auto py-16 grid grid-cols-1 md:grid-cols-2 gap-10 px-6"
+    >
+      <!-- Info -->
+      <div>
+        <h2 class="text-3xl font-bold mb-5">Informasi Kontak</h2>
+        <p class="mb-3">
+          <i class="fa-solid fa-location-dot text-blue-600"></i> Jl. Depok,
+          Sukamenak, Purbaratu, Tasikmalaya
+        </p>
+        <p class="mb-3">
+          <i class="fa-solid fa-phone text-blue-600"></i> +(62)265312059
+        </p>
+        <p class="mb-3">
+          <i class="fa-solid fa-envelope text-blue-600"></i>
+          info@smkn4tsm.sch.id
+        </p>
+        <div class="flex space-x-4 mt-4">
+          <a href="https://www.tiktok.com/@smkn4tasikmalaya" class="text-xl"
+            ><i class="fa-brands fa-tiktok"></i
+          ></a>
+          <a href="https://www.instagram.com/smkn4tsmofficial" class="text-xl"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a href="#" class="text-xl"><i class="fa-brands fa-twitter"></i></a>
+          <a
+            href="https://youtube.com/@smkn4tasikmalayamediaoffic704"
+            class="text-xl"
+            ><i class="fa-brands fa-youtube"></i
+          ></a>
+        </div>
+      </div>
+
+      <!-- Form EmailJS -->
+      <div>
+        <h2 class="text-3xl font-bold mb-5">Kirim Pesan</h2>
+        <form
+          id="formKontak"
+          class="space-y-4 bg-white shadow-lg p-6 rounded-lg"
+        >
+          <input
+            type="text"
+            name="from_name"
+            placeholder="Nama Lengkap"
+            required
+            class="w-full p-3 border rounded"
+          />
+          <input
+            type="email"
+            name="from_email"
+            placeholder="Email"
+            required
+            class="w-full p-3 border rounded"
+          />
+          <textarea
+            name="message"
+            rows="5"
+            placeholder="Tulis pesan..."
+            required
+            class="w-full p-3 border rounded"
+          ></textarea>
+          <button
+            type="submit"
+            class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-800 w-full"
+          >
+            Kirim
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white text-center py-4">
+      &copy; 2025 Dibuat Dengan ❤️ Oleh Andre Rizki Kurnia
+    </footer>
+
+    <!-- Script -->
+    <script>
+      // Navbar hamburger
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // EmailJS init
+      (function () {
+        emailjs.init("OSVnzeuLq07tnKa_b"); // Ganti pake Public Key EmailJS lu
+      })();
+
+      // Form kirim
+      document
+        .getElementById("formKontak")
+        .addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          emailjs.sendForm("service_mmxh5sm", "template_1iue2bb", this).then(
+            function () {
+              alert("Pesan berhasil dikirim! 🚀");
+            },
+            function (error) {
+              alert("Gagal: " + JSON.stringify(error));
+            }
+          );
+        });
+    </script>
+  </body>
+</html>
